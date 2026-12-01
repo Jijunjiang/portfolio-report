@@ -479,3 +479,13 @@ date_suggested,symbol,type,strike,expiration,contracts_suggested,total_premium_s
 2026-11-30,O,call,60,2026-12-18,0,0,59.91,Skip,"Existing 54-of-80-contract position now essentially at-the-money (~0.15% OTM, delta 0.515); not stacking a new call on a position already this close to the strike",,,,,,,,,,,,,
 2026-11-30,SPG,call,240,2027-01-15,0,0,234.91,Skip,Existing position at full capacity (3 of ~3.10 contracts available),,,,,,,,,,,,,
 2026-11-30,GOOG,,,,0,0,288.92,Skip,Standing user exclusion - never suggest an option trade on GOOG in either direction,,,,,,,,,,,,,
+2026-12-01,SOFI,put,12.00,2026-12-18,10,105.0,13.90,Sell,"Effective cost $11.895 vs 52wk low $11.95 (-0.46%, just below low); assignment delta 11.60%; no dividend/PE floor but discount thesis holds",,,,,,,88,25,20,10,15,10,8
+2026-12-01,HOOD,put,61.00,2026-12-18,10,610.0,74.08,Sell,"Effective cost $60.39 vs 52wk low $61.26 (-1.42%, below low); delta 10.05%; no dividend floor, annualized yield ~36.5% reads rich vs delta",,,,,,,86,25,20,10,15,10,6
+2026-12-01,ORCL,put,97.50,2026-12-18,10,3450.0,109.905,Sell,"Effective cost $94.05 vs 52wk low $99.34 (-5.33%, below low); delta 24.22%; earnings 12/14 PM confirmed before 12/18 expiry inflates premium (annualized ~76.0%) - earnings-premium case, not mispricing",,,,,,,76,25,20,10,8,10,3
+2026-12-01,INTC,call,85.00,2026-12-18,30,420.0,62.80,Sell,"Covered call, 35.35% OTM, delta 3.68% (almost-impossible-to-settle tier); respects $70,380 embedded gain; tax-adjusted EV ~$2,590 vs $420 premium flagged (Category E)",,,,,,,90,35,20,15,15,5,
+2026-12-01,TSM,call,480.00,2026-12-18,2,27.0,378.78,Sell,"Covered call, 26.76% OTM, delta 1.11% (almost-impossible-to-settle tier); respects $52,015 embedded gain; tax-adjusted EV ~$577 vs $27 premium flagged (Category E)",,,,,,,90,35,20,15,15,5,
+2026-12-01,NVDA,,,,0,0,157.605,Skip,"Active wash-sale watch window from 11/12 loss sale, open through ~12/12; still inside the window",,,,,,,,,,,,,
+2026-12-01,BRK.B,call,550,2026-12-18,0,0,575.789,Skip,"Zero spare capacity (5 of ~5.38 contracts available already short); ~4.69% ITM, delta 0.884 - high assignment reading, not adding exposure",,,,,,,,,,,,,
+2026-12-01,O,call,60,2026-12-18,0,0,58.7875,Skip,"Existing 54-of-80.41-contract position now ~2.06% OTM, delta 0.3125 - within the standard 0.20-0.30 delta screen this account explicitly avoids for new covered calls; not stacking more at a strike this close despite ~26 spare contracts",,,,,,,,,,,,,
+2026-12-01,SPG,call,240,2027-01-15,0,0,231.78,Skip,"Existing position at full capacity (3 of ~3.10 contracts available)",,,,,,,,,,,,,
+2026-12-01,GOOG,,,,0,0,296.24,Skip,Standing user exclusion - never suggest an option trade on GOOG in either direction,,,,,,,,,,,,,
