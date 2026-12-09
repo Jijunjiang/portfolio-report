@@ -539,3 +539,13 @@ date_suggested,symbol,type,strike,expiration,contracts_suggested,total_premium_s
 2026-12-08,O,call,60,2026-12-18,0,0,59.45,Skip,"Existing 54-of-80.41-contract position moved further OTM today (0.93% OTM, delta 0.4091, versus 0.125% OTM/0.5039 on 12/7) as O fell -0.64%; not stacking more either way",,,,,,,,,,,,,
 2026-12-08,SPG,call,240,2027-01-15,0,0,230.225,Skip,Existing position at full capacity (3 of ~3.10 contracts available),,,,,,,,,,,,,
 2026-12-08,GOOG,,,,0,0,281.5572,Skip,Standing user exclusion - never suggest an option trade on GOOG in either direction,,,,,,,,,,,,,
+2026-12-09,SOFI,put,11.5,2026-12-18,10,75,13.139,Sell,"Delta fell to 10.8% (from 12.60% on 12/8) as SOFI rose further to $13.139; effective cost $11.425 stays below the 52wk low ($11.95)",,,,,,,88,25,20,10,15,10,8
+2026-12-09,HOOD,put,61,2026-12-18,10,435,72.95,Sell,"HOOD rallied +5.15% to $72.95; delta fell to 8.9% (from 16.43% on 12/8); effective cost $60.565 stays below the 52wk low ($61.26)",,,,,,,87,25,20,10,15,10,7
+2026-12-09,ORCL,put,85,2026-12-18,10,2740,98.34,Sell,"ORCL rose +1.19% to $98.34, extending its bounce off the 12/7 fresh 52wk low; delta fell to 21.3% (from 22.93% on 12/8); effective cost $82.26 stays below the 52wk low ($92.27); earnings confirmed 12/14 PM before 12/18 expiry - flagged, not silent",,,,,,,86,25,20,20,8,10,3
+2026-12-09,INTC,call,85,2026-12-18,30,75,55.34,Sell,"Covered call, far OTM (delta 0.96%), full spare capacity; tax-adjusted EV (~$455) large vs premium but still worth taking given depth OTM",,,,,,,90,35,20,15,15,5,
+2026-12-09,TSM,call,480,2026-12-18,2,8,335.5975,Sell,"Covered call, far OTM (delta 0.32%), full spare capacity; tax-adjusted EV (~$138) large vs premium but still worth taking given depth OTM",,,,,,,90,35,20,15,15,5,
+2026-12-09,NVDA,,,,0,0,129.78,Skip,"Active wash-sale watch window from the 11/12 loss sale, open through ~12/12; 3 days remaining",,,,,,,,,,,,,
+2026-12-09,BRK.B,call,550,2026-12-18,0,0,569.9401,Skip,"Zero spare capacity (5 of ~5.375 contracts already short); ~3.63% ITM, delta 0.8729 - moved further from near-certain assignment today as BRK.B fell -1.29%, but still ITM; not adding exposure",,,,,,,,,,,,,
+2026-12-09,O,call,60,2026-12-18,0,0,59.01,Skip,"Existing 54-of-80.41-contract position moved further OTM today (1.68% OTM, delta 0.3104, versus 0.93% OTM/0.4091 on 12/8) as O fell -0.42%; not stacking more either way",,,,,,,,,,,,,
+2026-12-09,SPG,call,240,2027-01-15,0,0,230.46,Skip,Existing position at full capacity (3 of ~3.10 contracts available),,,,,,,,,,,,,
+2026-12-09,GOOG,,,,0,0,275.83,Skip,Standing user exclusion - never suggest an option trade on GOOG in either direction,,,,,,,,,,,,,
