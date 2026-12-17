@@ -1,4 +1,4 @@
-<title>Portfolio Report — 2026-12-14</title>
+<title>Portfolio Report — 2026-12-17</title>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <style>
   :root {
@@ -283,84 +283,79 @@
   <header class="top">
     <div>
       <div class="eyebrow">Daily portfolio report · Robinhood</div>
-      <h1>2026&#8202;-&#8202;12&#8202;-&#8202;14</h1>
+      <h1>2026&#8202;-&#8202;12&#8202;-&#8202;17</h1>
     </div>
     <div class="netnum">
       <div class="label">Total net worth</div>
-      <div class="value mono">$1,669,961</div>
+      <div class="value mono">$1,765,985</div>
     </div>
   </header>
 
   <h2><span class="idx">01</span> Overview</h2>
-  <div class="callout" style="border-color: var(--loss); background: var(--loss-soft)">
-    <div class="tag" style="color:var(--loss)">Headline: net worth falls -0.95% on a broad selloff — INTC, META, MSFT, GOOG the biggest drags; BRK.B's short call reverses back toward near-certain assignment; NVDA's wash-sale window has closed, reopening it as a CSP candidate at its 52-week low</div>
-    <p>A broad-based selloff after 12/11's mixed, mostly-positive session: 10 of 14 main-account equity positions fell, led by INTC -3.81% and META -3.72%, with MSFT, GOOG, ASML, BULL, NVDA, SOFI, and SPG all lower too. Only O (+0.76%), ORCL (+1.00%), BRK.B (+0.13%), and HOOD (+0.33%, ending a two-day slide) gained. Net worth fell <strong>-$16,012.39 (-0.95%)</strong> to <strong>$1,669,961.40</strong>. BRK.B's short call reversed direction — delta rose to 0.8169 (from 0.7803) as its 12/18 expiry's shrinking DTE (7&rarr;4 days) sharpened gamma — see &sect;02. A live-tool check this run also found the opportunity-scanner's <code class="mono">Operating margin</code> filter broken server-side, zeroing two of four archetypes — see &sect;08.</p>
+  <div class="callout" style="border-color: var(--gain); background: var(--gain-soft)">
+    <div class="tag" style="color:var(--gain)">Headline: net worth jumps +5.75% as a broad rally meets a major user-directed rebalancing — BRK.B and O fully exited (both calls closed first), margin loan cut 82% to $150K, forward dividends fall ~$25.9K/yr</div>
+    <p>Markets slid to fresh 52-week lows on several core holdings by 12/16's close (GOOG, NVDA, SOFI, BULL), then rallied hard across the board today — every main-account position gained, led by NVDA +11.87% and HOOD +10.65%. Separately, and not initiated by this report, the user bought back both open short calls (BRK.B $550c, O $60c) and sold the full BRK.B and O equity positions outright, then redeployed the proceeds into NVDA, MSFT, HOOD, SOFI, ORCL, and BULL — all bought today. Net worth rose <strong>+$96,023.15 (+5.75%)</strong> to <strong>$1,765,984.55</strong>. See &sect;02 for the realized-gain detail and &sect;05 for the margin paydown.</p>
   </div>
-  <p class="lede">Prices are live quotes as of today's session (~20:39 UTC), compared against the official 12/11 close (markets were closed 12/12&ndash;12/13).</p>
+  <p class="lede">Prices are live quotes as of today's session (~20:39 UTC), compared against the official 12/16 close.</p>
   <div class="tiles">
     <div class="tile">
       <div class="label">Main account value</div>
-      <div class="num mono">$1,636,544</div>
+      <div class="num mono">$1,731,271</div>
       <div class="sub">margin, individual · ••••2213</div>
     </div>
     <div class="tile">
       <div class="label">Unrealized gain (equity)</div>
-      <div class="num mono gain">+$564,345</div>
-      <div class="sub">down from $579,797 — live-quote-timing comparison, not a clean daily return</div>
+      <div class="num mono gain">+$606,939</div>
+      <div class="sub">not directly comparable to 12/14 — BRK.B/O gone, six positions added to</div>
     </div>
     <div class="tile">
       <div class="label">Margin loan-to-value</div>
-      <div class="num mono">33.37%</div>
-      <div class="sub">up from 33.15% — loan balance unchanged, collateral value fell</div>
+      <div class="num mono">8.04%</div>
+      <div class="sub">down from 33.37% — the loan itself was paid down, not just revalued</div>
     </div>
     <div class="tile">
       <div class="label">Open option premium</div>
-      <div class="num mono">$3,100</div>
-      <div class="sub">unchanged — no new option activity today</div>
+      <div class="num mono">$750</div>
+      <div class="sub">down from $3,100 — only SPG remains open</div>
     </div>
     <div class="tile">
       <div class="label">Realized P&amp;L, YTD</div>
-      <div class="num mono gain">+$13,262.07</div>
-      <div class="sub">options $26,629.00 &middot; equity -$13,366.93 &middot; crypto $0 — unchanged, no closes today</div>
+      <div class="num mono gain">+$58,688.55</div>
+      <div class="sub">options $23,871.00 &middot; equity $34,817.55 &middot; crypto $0 — +$45,426 since 12/14</div>
     </div>
     <div class="tile">
       <div class="label">Forward dividend estimate</div>
-      <div class="num mono">≈$35,991/yr</div>
-      <div class="sub">effectively flat vs. 12/11 — no holdings changed size</div>
+      <div class="num mono loss">≈$10,140/yr</div>
+      <div class="sub">down from ≈$35,991/yr — O's exit removed a major payer</div>
     </div>
   </div>
 
   <h2><span class="idx">02</span> Tax exposure</h2>
-  <div class="callout" style="border-color: var(--caution); background: var(--caution-soft)">
-    <div class="tag" style="color:var(--caution)">#1 — BRK.B's short call reverses back toward near-certain assignment</div>
-    <p>The $550 call (5 contracts, exp 12/18, zero spare capacity) widened to <strong>&asymp;2.09% ITM</strong> (delta 0.8169, up from 12/11's 2.01%/0.7803) even though BRK.B only rose +0.13% &mdash; mostly a time-decay effect, with just 4 days left to the 12/18 expiry sharpening gamma. Still the single most actionable item today &mdash; assignment on the 500 covered shares would still realize the bulk of the position's embedded gain.</p>
+  <div class="callout" style="border-color: var(--gain); background: var(--gain-soft)">
+    <div class="tag" style="color:var(--gain)">#1 — BRK.B and O fully exited today, both realizing gains</div>
+    <p>Both short calls were bought back first — BRK.B $550c (5 contracts) for $10.00/contract ($5,000 debit against a $1,000 credit) and O $60c (54 contracts) for $0.02/contract ($108 debit against a $1,350 credit) — then the full underlying positions were sold: 537.524991 BRK.B shares @ avg $559.5492 (<strong>&asymp;+$41,877</strong> realized) and 8,041.070479 O shares @ avg $58.1101 (<strong>&asymp;+$6,273</strong> realized). Net option P&amp;L on the two closes: <strong>-$2,758</strong> — a real loss (not a roll; no new same-underlying option was opened).</p>
   </div>
   <div class="callout" style="background:var(--surface); border-color:var(--border); border-left-color: var(--ink-faint)">
-    <div class="tag" style="color:var(--ink-muted)">#2 — O's short call moves slightly closer to the money</div>
-    <p>The $60 call (54 of ~80.41 contracts, exp 12/18) moved to <strong>&asymp;1.28% OTM</strong> (delta 0.2972, from 1.51% OTM/0.2937 on 12/11) as O rose +0.76% today.</p>
+    <div class="tag" style="color:var(--ink-muted)">#2 — SPG's remaining covered call moves sharply further OTM</div>
+    <p>SPG's $240 call (3 contracts, exp 2027-01-15) widened to <strong>&asymp;8.38% OTM</strong> (delta 0.0828, vs. 5.25%/0.2170 on 12/14) as SPG eased -1.21% even while the broader market rallied hard. Essentially no near-term assignment risk now.</p>
   </div>
-  <div class="callout" style="background:var(--surface); border-color:var(--border); border-left-color: var(--ink-faint)">
-    <div class="tag" style="color:var(--ink-muted)">#3 — SPG's covered call widens away from the money</div>
-    <p>SPG's $240 call (3 contracts, exp 2027-01-15) sits at <strong>&asymp;5.25% OTM</strong> (delta 0.2170, vs. 4.54%/0.2624 on 12/11) &mdash; 32 DTE, the least imminent of the three.</p>
-  </div>
-  <p class="lede">No new closing trades today (realized P&amp;L YTD unchanged). Holding-period (ST/LT) split still not computable &mdash; no lot dates in this API. <strong>NVDA's wash-sale watch window has closed</strong> (ran through ~12/12); NVDA fell -1.85% today to $125.17, widening its unrealized position to -$14,048 (from -$12,884 on 12/11) &mdash; it's now eligible for a new option suggestion again, see &sect;07.</p>
+  <p class="lede">Holding-period (ST/LT) split still not computable &mdash; no lot dates in this API, for either today's closes or any open position. No wash-sale flags today: neither BRK.B nor O was sold at a loss, and NVDA's wash-sale window (closed 12/14) stays closed since no NVDA shares were sold at a loss recently.</p>
 
   <div class="table-scroll" style="margin-bottom:1rem">
     <table style="min-width:420px">
-      <thead><tr><th>Realized P&amp;L YTD (2026-01-01 &rarr; today)</th><th>Amount</th></tr></thead>
+      <thead><tr><th>Realized P&amp;L YTD (2026-01-01 &rarr; today)</th><th>Amount</th><th>Δ since 12/14</th></tr></thead>
       <tbody class="mono">
-        <tr><td>Options</td><td class="gain-cell">$26,629.00</td></tr>
-        <tr><td>Equity</td><td class="loss-cell">-$13,366.93</td></tr>
-        <tr><td>Crypto</td><td>$0.00</td></tr>
-        <tr><td><strong>Combined</strong></td><td class="gain-cell"><strong>$13,262.07</strong></td></tr>
+        <tr><td>Equity</td><td class="gain-cell">$34,817.55</td><td class="gain-cell">+$48,184.48</td></tr>
+        <tr><td>Options</td><td class="gain-cell">$23,871.00</td><td class="loss-cell">-$2,758.00</td></tr>
+        <tr><td>Crypto</td><td>$0.00</td><td>unchanged</td></tr>
+        <tr><td><strong>Combined</strong></td><td class="gain-cell"><strong>$58,688.55</strong></td><td class="gain-cell"><strong>+$45,426.48</strong></td></tr>
       </tbody>
     </table>
   </div>
-  <p class="lede" style="margin-top:-0.5rem">Unchanged from 12/11 — no equity or option closes today. The two prior INTC-chain rolls ($1,700 credit net, $2,890 debit net, -$1,190 combined) remain unchanged.</p>
 
   <div class="callout" style="background:var(--surface); border-color:var(--border); border-left-color: var(--ink-faint)">
     <div class="tag" style="color:var(--ink-muted)">Hard data gap — not an estimate, genuinely unavailable here</div>
-    <p><strong>Short-term vs. long-term gain split:</strong> not computable &mdash; no lot acquisition dates anywhere in this API. See Robinhood's 1099-B / tax-lot view in the app for the real answer.</p>
+    <p><strong>Short-term vs. long-term gain split:</strong> not computable &mdash; no lot acquisition dates anywhere in this API. See Robinhood's 1099-B / tax-lot view in the app for the real answer, including for today's BRK.B and O sales.</p>
   </div>
 
   <h2><span class="idx">03</span> Dividend income</h2>
@@ -368,72 +363,70 @@
     <div class="tile">
       <div class="label">YTD dividends received</div>
       <div class="num mono gain">$11,687.20</div>
-      <div class="sub">via DRIP · 31 orders, 14 symbols · unchanged, zero new activity since 9/12</div>
+      <div class="sub">via DRIP · unchanged, zero new activity since 12/14</div>
     </div>
     <div class="tile">
       <div class="label">Forward annualized estimate</div>
-      <div class="num mono">≈$35,991/yr</div>
-      <div class="sub">main account ≈$35,842 + Roth's QQQ $148.51 — effectively flat vs. 12/11</div>
+      <div class="num mono loss">≈$10,140/yr</div>
+      <div class="sub">main account ≈$9,992 + Roth's QQQ $148.51 — down ≈$25,851/yr vs. 12/14</div>
     </div>
   </div>
-  <p class="lede">No new DRIP activity since 9/12. GOOG's $0.22/sh dividend is payable today, 12/14, and META went ex-dividend today ($0.525/sh, payable 12/22) &mdash; both timing notes, not yet reflected in the YTD figure.</p>
+  <p class="lede">The drop is structural, not a market move: O (a meaningful dividend payer) and BRK.B (equity-heavy, pays nothing) both exited the portfolio today, and the proceeds went into a mix of lower-yield and non-dividend names.</p>
 
   <h2><span class="idx">04</span> Holdings — main account</h2>
-  <p class="lede" style="margin-top:-0.4rem">Live quotes as of today's session. "Move" is today's change vs. the official 12/11 close. Equity-sum cross-check: ≈$2,449,818 vs. broker's own <code class="mono">equity_value</code> of $2,450,172 (gap ≈$354 — within this report's usual live-quote-timing tolerance). 10 of 14 rows fell today.</p>
+  <p class="lede" style="margin-top:-0.4rem">Live quotes as of today's session. "Move" is today's change vs. the official 12/16 close. BRK.B and O no longer appear — both fully sold today. Equity-sum cross-check: ≈$1,868,848 vs. broker's own <code class="mono">equity_value</code> of $1,869,323 (gap ≈$475 — within this report's usual live-quote-timing tolerance). Every row gained today.</p>
   <div class="table-scroll">
     <table>
       <thead>
         <tr><th>Symbol</th><th>Qty</th><th>Avg cost</th><th>Price</th><th>Value</th><th>Unrealized gain</th><th>Move (today)</th></tr>
       </thead>
       <tbody class="mono">
-        <tr style="background:var(--loss-soft)"><td class="sym">GOOG</td><td>2,923.00</td><td>$122.23</td><td>$263.7600</td><td>$770,972</td><td class="gain-cell">+$413,693</td><td class="loss-cell">&minus;0.39% (largest position by dollar value)</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">META</td><td>125.22</td><td>$610.41</td><td>$661.2600</td><td>$82,805</td><td class="gain-cell">+$6,368</td><td class="loss-cell">&minus;3.72% (ex-dividend today)</td></tr>
-        <tr><td class="sym">O</td><td>8,041.07</td><td>$57.33</td><td>$59.2350</td><td>$476,313</td><td class="gain-cell">+$15,318</td><td class="gain-cell">+0.76% (short call moves closer to money — &sect;02 #2)</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">SPG</td><td>310.01</td><td>$131.36</td><td>$227.3900</td><td>$70,493</td><td class="gain-cell">+$29,770</td><td class="loss-cell">&minus;0.17%</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">MSFT</td><td>281.86</td><td>$409.97</td><td>$428.4100</td><td>$120,750</td><td class="gain-cell">+$5,197</td><td class="loss-cell">&minus;2.61%</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">INTC</td><td>3,056.00</td><td>$39.77</td><td>$52.5699</td><td>$160,654</td><td class="gain-cell">+$39,116</td><td class="loss-cell">&minus;3.81% (largest dollar drag today)</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">TSM</td><td>207.50</td><td>$128.11</td><td>$326.3550</td><td>$67,720</td><td class="gain-cell">+$41,137</td><td class="loss-cell">&minus;1.39%</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">NVDA</td><td>400.00</td><td>$160.29</td><td>$125.1700</td><td>$50,068</td><td class="loss-cell">&minus;$14,048</td><td class="loss-cell">&minus;1.85% (wash-sale window closed — re-eligible, &sect;07)</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">ASML</td><td>52.00</td><td>$719.62</td><td>$1,282.4550</td><td>$66,688</td><td class="gain-cell">+$29,267</td><td class="loss-cell">&minus;2.33%</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">SOFI</td><td>4,900.00</td><td>$12.08</td><td>$12.6000</td><td>$61,740</td><td class="gain-cell">+$2,548</td><td class="loss-cell">&minus;1.10%</td></tr>
-        <tr><td class="sym">ORCL</td><td>572.64</td><td>$143.28</td><td>$98.1500</td><td>$56,205</td><td class="loss-cell">&minus;$25,843</td><td class="gain-cell">+1.00% (earnings today, 12/14 PM)</td></tr>
-        <tr style="background:var(--loss-soft)"><td class="sym">BULL</td><td>11,500.00</td><td>$6.83</td><td>$3.6850</td><td>$42,378</td><td class="loss-cell">&minus;$36,168</td><td class="loss-cell">&minus;1.21% (third straight decline)</td></tr>
-        <tr><td class="sym">HOOD</td><td>1,800.00</td><td>$58.97</td><td>$67.3500</td><td>$121,230</td><td class="gain-cell">+$15,084</td><td class="gain-cell">+0.33% (ends a two-day slide)</td></tr>
-        <tr><td class="sym">BRK.B</td><td>537.52</td><td>$481.65</td><td>$561.4700</td><td>$301,804</td><td class="gain-cell">+$42,905</td><td class="gain-cell">+0.13% (short call reverses toward assignment — &sect;02 #1)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">GOOG</td><td>2,923.00</td><td>$122.23</td><td>$275.5800</td><td>$805,522</td><td class="gain-cell">+$448,243</td><td class="gain-cell">+5.20% (largest position by dollar value)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">META</td><td>125.22</td><td>$610.41</td><td>$703.3800</td><td>$88,079</td><td class="gain-cell">+$11,642</td><td class="gain-cell">+3.76%</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">NVDA</td><td>450.00</td><td>$157.29</td><td>$137.9100</td><td>$62,060</td><td class="loss-cell">&minus;$8,721</td><td class="gain-cell">+11.87% (bought +50sh today near the 52wk low)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">SPG</td><td>310.01</td><td>$131.36</td><td>$221.4400</td><td>$68,648</td><td class="gain-cell">+$27,926</td><td class="gain-cell">+1.21% (lagged the rally — call now 8.38% OTM, &sect;02 #2)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">MSFT</td><td>301.86</td><td>$411.83</td><td>$439.5350</td><td>$132,676</td><td class="gain-cell">+$8,363</td><td class="gain-cell">+4.08% (bought +20sh today)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">INTC</td><td>3,056.00</td><td>$39.77</td><td>$58.2600</td><td>$178,043</td><td class="gain-cell">+$56,505</td><td class="gain-cell">+8.59%</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">TSM</td><td>207.50</td><td>$128.11</td><td>$356.1850</td><td>$73,910</td><td class="gain-cell">+$47,327</td><td class="gain-cell">+6.83%</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">HOOD</td><td>2,000.00</td><td>$60.05</td><td>$71.4800</td><td>$142,960</td><td class="gain-cell">+$22,860</td><td class="gain-cell">+10.65% (bought +200sh today)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">SOFI</td><td>6,000.00</td><td>$12.18</td><td>$12.6801</td><td>$76,081</td><td class="gain-cell">+$3,001</td><td class="gain-cell">+5.84% (bought +1,100sh today)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">ASML</td><td>52.00</td><td>$719.62</td><td>$1,391.1650</td><td>$72,341</td><td class="gain-cell">+$34,920</td><td class="gain-cell">+4.64%</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">ORCL</td><td>802.64</td><td>$136.12</td><td>$120.0400</td><td>$96,349</td><td class="loss-cell">&minus;$12,907</td><td class="gain-cell">+6.78% (bought +230sh today)</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">BULL</td><td>18,000.00</td><td>$5.80</td><td>$4.0100</td><td>$72,180</td><td class="loss-cell">&minus;$32,220</td><td class="gain-cell">+7.94% (bought +6,500sh today, 11,500&rarr;18,000)</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="lede" style="margin-top:1rem"><strong>INTC (-3.81%) and META (-3.72%) led today's declines</strong>, with MSFT, GOOG, ASML, SOFI, NVDA, SPG, and BULL all lower too. <strong>O (+0.76%), ORCL (+1.00%), HOOD (+0.33%), and BRK.B (+0.13%) were the only gainers</strong> &mdash; a broad reversal from 12/11's mostly-positive session. No trades occurred on this account.</p>
+  <p class="lede" style="margin-top:1rem"><strong>Every position gained today</strong> in a broad rally, led by NVDA (+11.87%) and HOOD (+10.65%). <strong>BRK.B and O are gone</strong> — both fully sold after their short calls were closed (&sect;02 #1). <strong>NVDA, MSFT, HOOD, SOFI, ORCL, and BULL were all added to today</strong> with the proceeds.</p>
 
   <h2><span class="idx">05</span> Margin</h2>
   <p class="lede">Approximation only — no maintenance-requirement tool exists here; check the app for the authoritative figure.</p>
   <div class="tiles">
     <div class="tile">
       <div class="label">Loan-to-value</div>
-      <div class="num mono">33.37%</div>
-      <div class="sub">up from 12/11's 33.15% — loan balance unchanged, collateral value fell</div>
+      <div class="num mono gain">8.04%</div>
+      <div class="sub">down from 12/14's 33.37% — a real paydown, loan balance itself fell</div>
     </div>
     <div class="tile">
       <div class="label">Buying power (margined)</div>
-      <div class="num mono">$1,913,901</div>
-      <div class="sub">unchanged to the decimal — no trades today</div>
+      <div class="num mono">$2,576,925</div>
+      <div class="sub">up from $1,913,901 on the deleveraging</div>
     </div>
     <div class="tile">
       <div class="label">Buying power (unleveraged)</div>
-      <div class="num mono">$956,950</div>
-      <div class="sub">unchanged to the decimal — no trades today</div>
+      <div class="num mono">$1,244,507</div>
+      <div class="sub">up from $956,950 on the deleveraging</div>
     </div>
     <div class="tile">
       <div class="label">Margin interest, estimated</div>
-      <div class="num mono">$100.80/day</div>
-      <div class="sub">4.5%/yr &times; loan balance &middot; 48 days tracked, $4,244.07 YTD-tracked</div>
+      <div class="num mono">$18.53/day</div>
+      <div class="sub">4.5%/yr &times; loan balance &middot; 49 days tracked, $4,262.60 YTD-tracked</div>
     </div>
   </div>
 
   <h2><span class="idx">06</span> Open option positions</h2>
-  <div class="callout" style="border-color: var(--caution); background: var(--caution-soft)">
-    <div class="tag" style="color:var(--caution)">3 positions, unchanged contracts — BRK.B's call reverses toward assignment while O and SPG diverge</div>
-    <p>BRK.B's call widened from ~2.01% to <strong>~2.09% ITM</strong> (delta 0.8169). O's call moved from ~1.51% OTM to <strong>~1.28% OTM</strong> (delta 0.2972). SPG's call widened to ~5.25% OTM.</p>
+  <div class="callout" style="border-color: var(--gain); background: var(--gain-soft)">
+    <div class="tag" style="color:var(--gain)">Down to 1 position from 3 — BRK.B and O both closed today</div>
+    <p>BRK.B's $550c and O's $60c were both bought back ahead of selling the underlying shares (&sect;02 #1). Only SPG's $240c remains, now <strong>~8.38% OTM</strong> (delta 0.0828) — much farther out than 12/14's 5.25% OTM as SPG lagged today's broader rally.</p>
   </div>
   <div class="table-scroll">
     <table>
@@ -441,18 +434,16 @@
         <tr><th>Underlying</th><th>Type</th><th>Strike</th><th>Exp</th><th>Qty</th><th>Premium</th><th>Price</th><th>Delta</th><th>OTM/ITM dist.</th><th>Earnings overlap</th></tr>
       </thead>
       <tbody class="mono">
-        <tr style="background:var(--caution-soft)"><td class="sym">BRK.B</td><td>call</td><td>$550</td><td>12/18</td><td>5</td><td>$1,000</td><td>$561.470</td><td>0.8169</td><td class="loss-cell">2.09% ITM (wider)</td><td class="flag no">none in next 31 days</td></tr>
-        <tr><td class="sym">O</td><td>call</td><td>$60</td><td>12/18</td><td>54</td><td>$1,350</td><td>$59.2350</td><td>0.2972</td><td class="gain-cell">1.28% OTM (closer)</td><td class="flag no">none in next 31 days</td></tr>
-        <tr><td class="sym">SPG</td><td>call</td><td>$240</td><td>2027-01-15</td><td>3</td><td>$750</td><td>$227.390</td><td>0.2170</td><td class="gain-cell">5.25% OTM (farther)</td><td class="flag no">none in next 31 days; 32 DTE</td></tr>
+        <tr><td class="sym">SPG</td><td>call</td><td>$240</td><td>2027-01-15</td><td>3</td><td>$750</td><td>$221.440</td><td>0.0828</td><td class="gain-cell">8.38% OTM (much wider)</td><td class="flag no">none before expiry</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="lede" style="margin-top:1rem">Total open short-option premium: <strong class="mono">≈$3,100</strong>, unchanged — no new option activity today.</p>
+  <p class="lede" style="margin-top:1rem">Total open short-option premium: <strong class="mono">≈$750</strong>, down from ≈$3,100 on 12/14.</p>
 
   <h2><span class="idx">07</span> Option-selling suggestions</h2>
-  <div class="callout" style="border-color: var(--caution); background: var(--caution-soft)">
-    <div class="tag" style="color:var(--caution)">Only 4 days to the 12/18 expiry — annualized yields are mechanically inflated; NVDA re-enters as a candidate; ORCL skipped for earnings today</div>
-    <p>The 12/18 cycle is now just 4 days out (was 8 on 12/11), which inflates every candidate's annualized-yield figure well beyond a normal 2&ndash;6 week window &mdash; treat those numbers as a DTE artifact, not real richness. <strong>NVDA's wash-sale window has closed</strong>, reintroducing it as a CSP candidate right at its 52-week low. <strong>ORCL is skipped this run</strong> &mdash; it reports earnings today (12/14 PM), so pre-earnings pricing would be stale by the time any suggestion is actionable. GOOG remains excluded per standing preference.</p>
+  <div class="callout" style="border-color: var(--accent); background: var(--accent-soft)">
+    <div class="tag" style="color:var(--accent)">29-day expiry (2027-01-15) used throughout; GOOG remains excluded; TSM's window spans a 1/14 earnings report</div>
+    <p>Three new cash-secured puts (SOFI, HOOD, NVDA) all priced with effective cost below each name's 52-week low, and two covered calls (INTC, TSM) deep past the "almost impossible to settle" bar. <strong>TSM reports earnings 2027-01-14 PM, one day before the 1/15 expiry</strong> — flagged explicitly, the only earnings-overlap case this run. BULL was screened and skipped (far-OTM strikes show a $0.00 bid despite today's large position build). META, MSFT, ASML, and ORCL weren't individually screened this run given the account's few-trades-per-quarter cadence and the volume of activity already reviewed above.</p>
   </div>
   <div class="table-scroll">
     <table>
@@ -460,30 +451,26 @@
         <tr><th>Symbol</th><th>Strike</th><th>Exp</th><th>DTE</th><th>Assign. prob.</th><th>Operation</th><th>Score</th></tr>
       </thead>
       <tbody class="mono">
-        <tr><td class="sym">SOFI</td><td>$12.00p</td><td>12/18</td><td>4</td><td>23.90%</td><td>Sell 10 ctr ($12,000, collects $135.00)</td><td>86/100</td></tr>
-        <tr><td class="sym">HOOD</td><td>$61p</td><td>12/18</td><td>4</td><td>13.60%</td><td>Sell 10 ctr ($61,000, collects $470.00)</td><td>86/100</td></tr>
-        <tr style="background:var(--gain-soft)"><td class="sym">NVDA</td><td>$118p</td><td>12/18</td><td>4</td><td>22.30%</td><td>Sell 5 ctr ($59,000, collects $680.00) — NEW</td><td>86/100</td></tr>
-        <tr><td class="sym">INTC</td><td>$85c</td><td>12/18</td><td>4</td><td>0.37%</td><td>Sell 30 ctr ($0 capital, collects $15.00)</td><td>90/100</td></tr>
-        <tr><td class="sym">TSM</td><td>$480c</td><td>12/18</td><td>4</td><td>0.09%</td><td>Sell 2 ctr ($0 capital, collects $3.00)</td><td>90/100</td></tr>
+        <tr><td class="sym">SOFI</td><td>$11.00p</td><td>1/15</td><td>29</td><td>16.4%</td><td>Sell 15 ctr ($16,500, collects $285.00)</td><td>88/100</td></tr>
+        <tr><td class="sym">HOOD</td><td>$60.00p</td><td>1/15</td><td>29</td><td>16.0%</td><td>Sell 10 ctr ($60,000, collects $1,315.00)</td><td>88/100</td></tr>
+        <tr style="background:var(--gain-soft)"><td class="sym">NVDA</td><td>$120.00p</td><td>1/15</td><td>29</td><td>18.3%</td><td>Sell 5 ctr ($60,000, collects $1,300.00)</td><td>88/100</td></tr>
+        <tr><td class="sym">INTC</td><td>$85.00c</td><td>1/15</td><td>29</td><td>3.71%</td><td>Sell 30 ctr ($0 capital, collects $480.00)</td><td>90/100</td></tr>
+        <tr style="background:var(--caution-soft)"><td class="sym">TSM</td><td>$480.00c</td><td>1/15</td><td>29</td><td>1.65%</td><td>Sell 2 ctr ($0 capital, collects $53.00) — earnings 1/14</td><td>83/100</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="lede" style="margin-top:1rem">Aggregate: $132,000 CSP capital committed (13.80% of unleveraged buying power), $1,303.00 total premium across all five. Logged to <code class="mono">reports/option-suggestion-log.csv</code> (10 new rows: 5 sell, 5 skip &mdash; ORCL, BRK.B, O, SPG, GOOG).</p>
+  <p class="lede" style="margin-top:1rem">Aggregate: $136,500 CSP capital committed (10.97% of unleveraged buying power), $3,433.00 total premium across all five. Logged to <code class="mono">reports/option-suggestion-log.csv</code> (8 new rows: 5 sell, 3 skip &mdash; BULL, SPG, GOOG).</p>
 
   <h2><span class="idx">08</span> Daily opportunity signal</h2>
-  <div class="callout" style="border-color: var(--loss); background: var(--loss-soft)">
-    <div class="tag" style="color:var(--loss)">Data-quality finding: the Operating margin scanner filter is broken server-side today, zeroing the compounder and steady_value archetypes</div>
-    <p>Both archetypes returned 0 raw matches. Tested directly: <code class="mono">Market cap &gt; $10B AND Operating margin &gt; -1</code> (a threshold that should match almost everything) also returned 0, while the same universe without that filter returned 58 sane results. This is a live server-side defect, not a real "nothing qualifies" signal — flagged for a human to confirm on the next run before adding it to the documented broken-filter list alongside Stochastic/Bollinger/Support.</p>
-  </div>
   <div class="callout" style="border-color: var(--caution); background: var(--caution-soft)">
-    <div class="tag" style="color:var(--caution)">Turnaround's gate survivors collapse (20&rarr;3) even as the raw universe only shrinks modestly (125&rarr;88) — still no High-confidence name</div>
-    <p>Turnaround: 88 raw matches, only 3 clear the 40%-off-high gate (AVAL 48.2%, PIPR 40.8%, FLG 40.6%) — down sharply from 20 on 12/11; 33 more sit in the 25-40% borderline band, a far larger cluster than the gate survivors. Domain leadership: 2 pass (AVAL, PIPR), 1 disqualified (FLG — Flagstar/NYCB, distressed). <strong>No High-confidence name today</strong>. Moderate: AVAL (8/15). Low: PIPR (6/15 — PEG 41.3 fails badly). Moonshot_growth: 0 raw matches, confirmed genuine (RSI&gt;75 alone had only 1 market-wide match, illiquid). Compounder and steady_value: not scoreable this run — see the filter outage above.</p>
+    <div class="tag" style="color:var(--caution)">Turnaround matches surge (88&rarr;235 raw, 3&rarr;21 past the 40%-off-high gate) as the 12/15&ndash;12/16 selloff pulls in a new wave — one High-confidence name (CTVA) deep-dived, but fails on momentum</div>
+    <p>235 raw turnaround matches (200-row scanner cap hit — 35 not individually retrievable), composition flipped from bank-dominated to industrials/energy/tech. 21 clear the &ge;40%-off-high gate (vs. 3 on 12/14); domain-leadership gate leaves 14 (7 disqualified as sub-scale/commoditized). Confidence bands: 1 High (CTVA, 80%), 9 Moderate, 4 Low. <strong>CTVA's full-rubric deep-dive scores only ≈34/93</strong> — it set a fresh 52-week low <em>today</em> with zero momentum confirmation (RSI/MACD/EMA/Aroon all unconfirmed), the exact false-positive pattern this scanner's validation note warns about. Watchlist only, not a signal. Moonshot_growth: 4 raw matches, MOD and MKTX pass domain-leadership (XERS/FENC disqualified, sub-scale biopharma). Compounder (112) and steady_value (151) logged with real scan data; domain-leadership not individually assessed at this scale this run — a disclosed scope limit, not a silent gap.</p>
   </div>
 
-  <h2><span class="idx">09</span> Changes since 2026-12-11</h2>
-  <p class="lede">Net worth <strong class="loss-cell">-$16,012.39 (-0.95%)</strong> to $1,669,961.40 on a broad-based selloff &mdash; 10 of 14 main-account equity positions fell, led by INTC -3.81% and META -3.72%; only O, ORCL, BRK.B, and HOOD gained. <strong>BRK.B's short call reversed direction</strong>, moving back toward near-certain assignment (delta 0.7803&rarr;0.8169, ~2.01%&rarr;~2.09% ITM) as the 12/18 expiry's shrinking DTE sharpened gamma; O's call moved closer to the money while SPG's moved farther away. <strong>A scanner data-quality issue surfaced</strong>: the Operating margin filter returned zero matches for any threshold today, zeroing the compounder and steady_value archetypes — a confirmed server-side defect, not a real result. <strong>NVDA's wash-sale window closed</strong>, reopening it as an option-suggestion candidate for the first time since 11/12 (new CSP at $118, below its 52-week low). <strong>ORCL skipped this run</strong> given today's PM earnings report. Margin loan-to-value rose to ~33.37% (from 33.15%) on falling collateral value, loan balance unchanged.</p>
+  <h2><span class="idx">09</span> Changes since 2026-12-14</h2>
+  <p class="lede">Net worth <strong class="gain-cell">+$96,023.15 (+5.75%)</strong> to $1,765,984.55 on a broad rally (every position gained, led by NVDA +11.87%) following fresh 52-week lows set 12/16 on GOOG, NVDA, SOFI, and BULL. <strong>BRK.B and O fully exited</strong> — both short calls bought back first (BRK.B $5,000, O $108), then both equity positions sold (BRK.B &asymp;+$41,877, O &asymp;+$6,273 realized), with proceeds funding buys into NVDA, MSFT, HOOD, SOFI, ORCL, and BULL. <strong>Margin loan cut 82%</strong> ($817,640&rarr;$150,286), loan-to-value falling from 33.37% to 8.04%. <strong>Forward dividend run-rate fell &asymp;$25,851/yr</strong> now that O is gone. Open option book shrank from 3 positions to 1 (SPG only, now 8.38% OTM). Realized P&amp;L YTD jumped +$45,426.48 on the BRK.B/O gains, net of a -$2,758 loss on the two option buybacks. Turnaround opportunity-scan matches surged (88&rarr;235 raw) as the selloff created a wave of new deep-value candidates.</p>
 
   <footer>
-    Generated from live Robinhood data via the <code class="mono">portfolio-report</code> skill. Analysis and suggestions only — no trades were placed by this report; the equity and option trades shown above were placed by the user, Robinhood's own automated features, or option assignment directly. Not tax or investment advice.
+    Generated from live Robinhood data via the <code class="mono">portfolio-report</code> skill. Analysis and suggestions only — no trades were placed by this report; the equity and option trades shown above were placed by the user directly. Not tax or investment advice.
   </footer>
 </div>
