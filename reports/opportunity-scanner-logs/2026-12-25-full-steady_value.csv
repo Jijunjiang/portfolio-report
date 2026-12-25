@@ -1,0 +1,150 @@
+date,ticker,name,price,market_cap,pe_ratio,operating_margin,return_on_equity,return_on_assets,b33_domainleadership_judgment,category_a,total_score
+2026-12-25,GOOG,Alphabet Class C,287.81,3.58033745e+12,15.101828,0.333213,0.459826,0.313343,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GOOGL,Alphabet Class A,291.73,3.58033745e+12,15.295561,0.333213,0.459826,0.313343,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NVDA,NVIDIA,140.86,3.40392e+12,15.234157,0.66082,1.169512,0.857109,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MU,Micron Technology,757.34,8.59512682224e+11,6.857207,0.745863,1.144503,0.810844,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,XOM,ExxonMobil Holdings Corporation,160.03,6.53328266631e+11,16.477366,0.124366,0.161539,0.091146,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SKHY,SK hynix Inc. ADR,124.43,6.207320693e+11,6.884315,0.745,0.994367,0.734802,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SHEL,Shell,97.2443,2.739583755e+11,8.511285,0.145495,0.183108,0.085212,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,VZ,Verizon,51.25,2.12576448653e+11,13.084184,0.208592,0.162408,0.041408,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PEP,PepsiCo,141.7,1.93413843188e+11,17.85283,0.153225,0.519433,0.099924,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TTE,TotalEnergies SE,84.92,1.844168536e+11,8.47505,0.162474,0.184894,0.073065,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TMUS,T-Mobile,172.75,1.831376348e+11,16.672131,0.206617,0.196109,0.052429,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,QCOM,Qualcomm,164.86,1.764002e+11,12.981102,0.200788,0.525707,0.24466,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NEE,NextEra Energy,84,1.76068842814e+11,15.126126,0.289644,0.172838,0.043758,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NVO,Novo Nordisk,39.54,1.72559979498e+11,9.994307,0.423875,0.562461,0.201489,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,COP,ConocoPhillips,136.8829,1.61081328166e+11,14.356164,0.247472,0.177641,0.093583,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CB,Chubb,363.21,1.38687116002e+11,12.722748,0.235418,0.151332,0.040273,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,WDC,Western Digital,358.1,1.34670282488e+11,12.65459,0.355987,1.225331,0.68529,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ACN,Accenture,225.29,1.33150835529e+11,16.034091,0.153753,0.304486,0.125972,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PGR,Progressive,231.34,1.33044558e+11,11.610076,0.163655,0.348747,0.093809,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PDD,PDD Holdings,90.12,1.2829072312e+11,9.936631,0.232214,0.214461,0.142737,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,RIO,Rio Tinto,78.2542,1.26671421536e+11,10.605527,0.283139,0.208326,0.101256,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CRM,Salesforce,156.29,1.2470932e+11,13.963458,0.214858,0.206454,0.089905,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,BMY,Bristol-Myers Squibb,56.68,1.15552172026e+11,12.534368,0.291916,0.449395,0.102721,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NEM,Newmont,108.0692,1.12949907278e+11,12.609049,0.556078,0.272932,0.165437,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,BP,British Petroleum,43.3642,1.11557301256e+11,12.798987,0.137293,0.183319,0.036167,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,VLO,Valero,365.54,1.01937825888e+11,8.312941,0.114624,0.545068,0.217643,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PBR,Petrobras,16.41,1.0041543165e+11,3.881517,0.372784,0.317701,0.11479,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PBR.A,Petrobras,14.6,1.0041543165e+11,3.452607,0.372784,0.317701,0.11479,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MPC,Marathon Petroleum,367.01,9.9693433999e+10,7.254607,0.113593,0.869235,0.179631,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SNDK,Sandisk Corporation,87.3,9.9557022903e+10,5.592072,0.615765,1.444208,1.065714,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GSK,GSK plc,48.9088,9.9115447916e+10,17.23316,0.191009,0.276942,0.075636,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CNQ,Canadian Natural Resource,46.15,9.3527028006e+10,9.437309,0.26821,0.317015,0.151576,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EQNR,Equinor,38.98,9.1372013181e+10,7.995851,0.3182,0.277626,0.084661,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AEM,Agnico Eagle Mines,171.5,8.6472092925e+10,13.973105,0.587824,0.233933,0.172171,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,BAM,Brookfield Asset Management,52.35,8.3552748337e+10,17.745763,0.846065,0.653369,0.27133,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EPD,Enterprise Products,38.24,8.231760743e+10,12.639073,0.121141,0.223003,0.082773,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ADBE,Adobe,208.77,8.145956e+10,11.455939,0.356989,0.626764,0.246301,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TRV,Travelers,385.98,7.9105191015e+10,10.149356,0.221193,0.262665,0.058236,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SU,Suncor,67.86,7.7880703855e+10,10.000392,0.218664,0.237752,0.119714,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EOG,EOG Resources,148.45,7.6590489569e+10,9.536475,0.373788,0.262387,0.152367,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AMX,America Movil,25.49,7.5649869011e+10,14.835743,0.215763,0.231104,0.053156,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,INTU,Intuit,283.85,7.4933320109e+10,16.187251,0.287999,0.250174,0.134282,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,HON,Honeywell International,234.63,7.4414225301e+10,11.625186,0.186127,0.526106,0.124893,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SPG,Simon Property Group,222.5,7.2110788584e+10,16.145848,0.458696,1.265494,0.136214,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NTES,NetEase,112.54,7.1929293835e+10,15.498568,0.366014,0.200236,0.14452,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AON,Aon,304.61,6.9757279469e+10,17.996716,0.286013,0.426491,0.073329,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,HPE,HP Enterprise,50.911,6.6887332744e+10,16.586319,0.104131,0.172056,0.054965,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ALL,Allstate,265.02,6.5393478308e+10,5.993876,0.22002,0.399242,0.094335,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NUE,Nucor,275.6,6.203060625e+10,17.564331,0.132942,0.187178,0.111871,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MPLX,MPLX,59.4406,6.0113024494e+10,13.864486,0.394226,0.309912,0.101379,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,OKE,ONEOK Inc.,94.78,5.9829746471e+10,14.736025,0.142497,0.181355,0.059614,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,B,Barrick Mining,35.75,5.8069925217e+10,9.130435,0.520065,0.359303,0.186719,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MET,MetLife,92.18,5.7929796742e+10,12.049673,0.106611,0.192395,0.006962,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,IMO,Imperial Oil,117.09,5.5062567692e+10,12.928897,0.141995,0.258123,0.133316,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,OXY,Occidental Petroleum,52.62,5.2534469902e+10,11.701559,0.293145,0.171619,0.065028,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,BKR,Baker Hughes Company,48.7,4.8482091052e+10,16.776632,0.122686,0.152004,0.060344,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CVE,Cenovus Energy,26.4357,4.8356248533e+10,7.781435,0.202646,0.270026,0.13863,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PYPL,PayPal,57.17,4.7488734897e+10,10.910305,0.185158,0.236869,0.058375,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,INFY,Infosys,11.96,4.7268860393e+10,14.728395,0.203427,0.326746,0.197122,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CCL,Carnival Corporation,30.52,4.5189562026e+10,14.125,0.159896,0.243563,0.060964,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AMP,Ameriprise,484.409,4.2102311216e+10,10.922973,0.284028,0.678027,0.021798,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ABEV,AmBev,2.61,4.0814003506e+10,13.43693,0.259508,0.180913,0.11474,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FOX,Fox (Class B),66.17,4.0345676719e+10,14.078723,0.204134,0.178268,0.09297,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FOXA,Fox (Class A),74.14,4.0345676719e+10,15.77234,0.204134,0.178268,0.09297,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AU,AngloGold Ashanti plc,76.19,3.8543208399e+10,9.907672,0.505612,0.538234,0.296641,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GEHC,GE HealthCare,79.67,3.6003735483e+10,16.835095,0.133383,0.206045,0.059481,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,HIG,The Hartford Insurance Group,129.79,3.4571203964e+10,8.65328,0.19337,0.232894,0.050169,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ZTS,Zoetis,84.38,3.4272766999e+10,14.345238,0.376975,0.680769,0.165054,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ACGL,Arch Capital,103.78,3.3633277716e+10,8.448078,0.278789,0.190329,0.053492,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GFI,Gold Fields,36.25,3.1919194506e+10,7.620902,0.535324,0.579658,0.326663,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,STLD,Steel Dynamics,218.31,3.1680367404e+10,16.451994,0.12435,0.210342,0.116062,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,UMC,United Microelectronics,12.5,3.1259709503e+10,11.802888,0.213838,0.204717,0.136037,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CQP,Cheniere Energy,61.98,3.0001896494e+10,10.835664,0.341562,9.209342,0.188331,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,RYAAY,Ryanair,59.5,2.9743570403e+10,14.957721,0.120756,0.182256,0.100172,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PUK,Prudential,24.61,2.9720225662e+10,8.653305,0.11005,0.194094,0.01774,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,VG,Venture Global,11.56,2.9104022925e+10,5.584541,0.400044,0.745598,0.101244,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EXPE,Expedia,235.88,2.7969306828e+10,13.826495,0.183902,1.7448,0.080118,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,QSR,Restaurant Brands International,80.045848,2.7937398883e+10,17.663736,0.270179,0.562864,0.082563,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,WRB,W. R. Berkley,74.86,2.7811670991e+10,15.826638,0.165583,0.192158,0.041864,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CINF,Cincinnati Financial,180.55,2.7716288998e+10,10.595657,0.252128,0.166742,0.063848,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,DLTR,Dollar Tree,147.31,2.7387803902e+10,17.83414,0.106231,0.455606,0.115569,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CTSH,Cognizant,60.6592,2.7107924972e+10,11.065693,0.1634,0.173458,0.124327,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AER,AerCap,176.88,2.6861633568e+10,9.042945,0.365677,0.170041,0.043615,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PPG,PPG,116.98,2.5840882e+10,16.429775,0.135334,0.198165,0.072466,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,HAL,Halliburton,31.15,2.5649187865e+10,13.029412,0.130005,0.187598,0.078999,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ZM,Zoom,88.3722,2.5608212898e+10,8.995931,0.235942,0.285691,0.235784,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TPR,Tapestry,129.4435,2.5521597336e+10,16.692802,0.239174,3.021317,0.246865,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EIX,Edison International,64.98,2.494960341e+10,6.890542,0.267094,0.22361,0.040303,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,THC,Tenet Healthcare,310.7,2.47279916e+10,9.060951,0.225218,0.823758,0.124995,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,KOF,Coca-Cola FEMSA,112.31,2.445368753e+10,17.147714,0.140678,0.178726,0.078243,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,EC,Ecopetrol,12.38,2.4375723249e+10,5.554899,0.290884,0.246499,0.070144,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AFRM,Affirm,68.42,2.3330939213e+10,11.92721,0.204407,0.460402,0.144116,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ALNY,Alnylam Pharmaceuticals,172.81,2.3037263072e+10,8.686869,0.195002,1.877271,0.464785,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,STZ,Constellation Brands,133.8,2.2657430815e+10,11.986571,0.319437,0.249289,0.091646,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LVS,Las Vegas Sands,36.5412,2.1988644127e+10,15.004098,0.223684,1.973455,0.087274,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,KGC,Kinross Gold,18.79,2.1935274913e+10,7.106061,0.523539,0.354663,0.247064,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PFG,Principal Financial,99.48,2.1127210937e+10,11.077951,0.147492,0.165659,0.005781,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,WSM,Williams-Sonoma,177.08,2.0730260661e+10,17.411996,0.196613,0.588918,0.226246,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TROW,T. Rowe Price,95.12,2.0291562366e+10,9.62753,0.351196,0.20403,0.149204,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LPLA,LPL Financial,256.77,1.9971690566e+10,14.697994,0.112541,0.251959,0.073296,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GEN,Gen Digital,32.81,1.9471320946e+10,16.659898,0.428271,0.471204,0.076656,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,WIT,Wipro,2.055,1.9351997661e+10,14.931185,0.159477,0.15815,0.096948,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,WES,Western Midstream Partners,42.36,1.7504046135e+10,13.798046,0.373983,0.343964,0.087535,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GIB,CGI Inc.,85.78,1.7458973492e+10,13.876365,0.16363,0.178334,0.093759,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ASND,Ascendis Pharma A/S,264.86,1.7423967924e+10,17.415405,0.312786,1.419552,0.477839,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SBS,Sabesp,4.89,1.7173868626e+10,11.938686,0.324477,0.165076,0.06604,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LDOS,Leidos,139.089,1.7034119542e+10,12.478105,0.118404,0.284455,0.097865,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,KSPI,Joint Stock Company Kaspi,89.9,1.6371239597e+10,7.979614,0.560648,0.421844,0.093789,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CF,CF Industries,110.72,1.6196665346e+10,7.808181,0.38602,0.482873,0.172791,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FSLR,First Solar,149.77,1.6098526797e+10,8.662811,0.376876,0.18749,0.137779,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,YPF,YPF Sociedad Anonima ADR,38.5348,1.5960036113e+10,6.955801,0.228938,0.180637,0.06929,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,ZTO,ZTO Express,21.14,1.5801097608e+10,11.269255,0.210548,0.163325,0.110462,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,HAS,Hasbro,107.53,1.5039424195e+10,16.025335,0.258174,1.492684,0.162822,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AIZ,Assurant,305.41,1.4985506964e+10,14.406132,0.106128,0.181332,0.02974,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,DINO,HF Sinclair,87.1394,1.4939872935e+10,4.498471,0.137452,0.351312,0.192771,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CRBG,Corebridge Financial,33.05,1.4447781267e+10,7.387892,0.195711,0.206115,0.00532,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LTM,LATAM Airlines,51.83,1.4328659537e+10,9.1767,0.137456,0.940247,0.086592,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,APA,APA Corporation,41.661,1.407153417e+10,6.814634,0.439746,0.381254,0.139549,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LOGI,Logitech,99.205,1.4025108963e+10,17.874775,0.178711,0.363493,0.206635,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,PAAS,Pan American Silver,33.96,1.3952607275e+10,8.926316,0.395698,0.22271,0.159054,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TRU,TransUnion,72.61,1.3846727e+10,17.666667,0.193546,0.173853,0.069356,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SQM,Sociedad Quimica y Minera,48.9,1.3587562016e+10,7.972869,0.414112,0.324781,0.128447,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,RNR,RenaissanceRe,330.15,1.3341106954e+10,9.44365,0.317079,0.244221,0.04852,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CCK,Crown Holdings,122.12,1.3195245883e+10,17.032078,0.120959,0.320347,0.065275,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MKC,McCormick,48.21,1.294192491e+10,8.696203,0.164331,0.232903,0.099603,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MKC.V,McCormick Voting Common Stock,48.27,1.294192491e+10,8.728752,0.164331,0.232903,0.099603,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,BF.B,Brown-Forman Corporation Class B,27.75,1.2900279394e+10,17.788462,0.290447,0.176456,0.089177,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FIS,Fidelity National Information,25.06,1.2891910802e+10,3.738416,0.172902,0.228089,0.087615,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,NVR,NVR,4857.21,1.2851147931e+10,13.426609,0.141615,0.288466,0.183631,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LII,Lennox,356.96,1.2198042326e+10,16.127544,0.194203,0.618524,0.177397,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AFG,American Financial Group,146.98,1.2163711019e+10,11.988581,0.164863,0.214502,0.030429,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GDDY,GoDaddy,105.16,1.1968244983e+10,14.464924,0.26051,11.667071,0.119967,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SEIC,SEI Investments,100.71,1.1942983481e+10,17.514783,0.29447,0.293212,0.22366,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,TLK,Telkom Indonesia,11.6,1.1656731087e+10,12.262906,0.23531,0.183765,0.081293,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FNF,Fidelity National Financial,43.44,1.1650296405e+10,11.109974,0.190709,0.179491,0.012213,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AGI,Alamos Gold,27.9,1.1632202887e+10,11.035714,0.572985,0.232461,0.163303,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,MLI,Mueller Industries,53.3649,1.1480710647e+10,13.505128,0.206867,0.261362,0.218694,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,FRO,Frontline,51.4,1.1425006663e+10,5.477054,0.685923,0.752499,0.362058,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,UHS,Universal Health Services,198.05,1.1418001772e+10,8.29008,0.108498,0.200486,0.093157,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,RRC,Range Resources,48.09,1.1198463567e+10,12.710875,0.337127,0.19629,0.119707,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,IT,Gartner,175.25,1.1055006763e+10,12.553725,0.20222,6.467668,0.127817,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GLPI,Gaming & Leisure Properties,37.71,1.0970716172e+10,11.496951,0.791371,0.202626,0.071148,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,GL,Globe Life,142.88,1.077882948e+10,9.563588,0.258151,0.194195,0.038379,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,SUZ,Suzano S.A. American Depositary Shares (each representing one Ordinary Share ) representing one Ordinary Share),8.7,1.0511928509e+10,6.638598,0.170745,0.174567,0.04838,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AR,Antero Resources,34.22,1.051019392e+10,7.724605,0.222219,0.175947,0.097117,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,LULU,Lululemon,95.94,1.037951246e+10,8.503979,0.166406,0.273698,0.154655,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,AM,Antero Midstream,21.71,1.025463166e+10,15.288732,0.547744,0.333713,0.110115,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,DECK,Deckers Outdoor,76.37,1.0193866607e+10,10.115232,0.235942,0.434415,0.273273,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A
+2026-12-25,CPT,Camden Property Trust,101.76,1.0183090739e+10,9.51028,0.172846,0.265496,0.122332,N/A (not individually assessed this run - scale limitation),N/A (Cat A not applicable),N/A

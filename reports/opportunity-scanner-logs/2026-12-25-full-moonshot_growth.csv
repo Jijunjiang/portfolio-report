@@ -1,0 +1,10 @@
+date,ticker,price,market_cap,net_profit_margin,operating_margin,peg,aroon_osc14,adx14,b33_domainleadership_judgment,category_a,total_score
+2026-12-25,MOD,252.9,13432000000,0.044846,0.107307,1.237657,88,39.334,leader,N/A (Cat A not applicable),N/A
+2026-12-25,MAAS,24.01,10745000000,0.183602,-0.12921,N/A,92,48.249,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,ADT,10.0,7314600000,0.134778,0.246254,0.25478,92,74.195,leader,N/A (Cat A not applicable),N/A
+2026-12-25,XERS,20.8,3798300000,0.150888,0.127033,0.08077,88,54.088,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,ATEN,46.37,3682800000,0.241982,0.169329,3.603796,88,48.189,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,CARS,17.01,885800000,0.158503,0.131053,0.360232,92,28.129,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,OOMA,25.76,716130000,0.122425,0.04354,0.816768,92,45.457,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,PRTH,8.08,667220000,0.092937,0.132176,0.354386,92,60.66,disqualified,N/A (Cat A not applicable),N/A
+2026-12-25,FENC,18.25,631500000,0.136289,0.05563,N/A,84,50.093,disqualified,N/A (Cat A not applicable),N/A
